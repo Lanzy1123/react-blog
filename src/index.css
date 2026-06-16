@@ -1,0 +1,104 @@
+
+.navbar {
+ padding: 20px;
+ display: flex;
+ align-items: center;
+ max-width: 600px;
+ margin: 0 auto;
+ border:1px solid #f2f2f2;
+}
+.navbar h1 {
+ color:#f13c77 ;
+}
+
+.navbar a {
+ margin-left: 16px;
+ text-decoration: none;
+ padding:6px ;
+}
+
+.navbar .links {
+ margin-left: auto;
+}
+
+.content {
+ max-width: 600px;
+ margin:40px auto;
+ padding: 20px;
+}
+
+.blog-preview {
+ padding: 10px 16px;
+ margin: 20px 0;
+ border: 1px solid #fafafa;
+ transition: border-radius 0.3s ease;
+}
+
+.blog-preview:hover {
+ box-shadow:1px 3px 5px rgba(0,0,0,0.5) ;
+ border-radius: 10px;
+}
+
+.blog-preview h3 {
+ font-size: 20px;
+ color: #f1356d;
+ margin-bottom: 8px;
+ text-decoration: none;
+}
+
+.linklink {
+ text-decoration: none;
+}
+.linklink p{
+ color: black;
+}
+
+.blog-details h2{
+ margin-bottom: 10px;
+ font-size: 20px;
+ color: #f1356d;
+}
+.blog-details div {
+  margin: 20px 0;
+}
+.blog-details button {
+ background: #f1356d;
+ color: #fff;
+ border: 0;
+ padding: 8px;
+ border-radius:8px ;
+ cursor: pointer;
+ }
+ 
+ .create {
+  max-width: 400px;
+  margin: 0 auto;
+  text-align: center;
+ }
+ .create label {
+  text-align: left;
+  display: block;
+ }
+ .create h2 {
+  font-size: 20px;
+  margin-bottom: 30px;
+  color: #f1356d;
+ }
+ .create input, .create textarea, .create select {
+  width: 100%;
+  padding: 6px 10px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  box-sizing: border-box;
+  display: block;
+ }
+ .create button {
+  background: #f1356d;
+  color:#fff ;
+  padding: 8px;
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 70%;
+  height: 50px;
+ }

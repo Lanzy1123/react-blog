@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1.0">
+ <title>Quadratic Solutions</title>
+ <style>
+  body {
+   display: flex;
+   flex-direction: column;
+   height: 100vh;
+   width: 100%;
+   align-items: center;
+   justify-content: center;
+   background: black;
+  }
+  
+  .content {
+   width: 80%;
+   border-radius: 10px;
+   box-shadow: 0 0 10px rgba(255,255,255,0.7);
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   padding: 10px;
+   height: auto;
+   background: rgba(255,255,255,0.8);
+  }
+  
+  .input-group {
+   display: flex;
+   flex-direction: row;
+   justify-content: space-evenly;
+   height: 80px;
+  }
+  
+  .inputs {
+   width: 33.33333%;
+   margin: 10px;
+  }
+  
+  .button {
+   border-radius: 10px;
+   height: 40px;
+   border: none;
+   background: rgba(0,0,0,0.7);
+   box-shadow: 0 0 20px rgba(0,0,0,0.5);
+   font-weight: bold;
+   margin-bottom:;
+  }
+  .content h1 {
+   text-shadow: 0 0 20px black;
+  }
+  
+  .marquee {
+   margin-top:100px;
+   color: white;
+  }
+ </style>
+</head>
+<body>
+ <div class="content">
+  <h1>QUADRATIC SOLVER</h1>
+  <div class="input-group">
+   
+   <input type="number" name="avalue" id="avalue" class="inputs" placeholder="A" required>
+   <input type="number" name="avalue" id="bvalue" class="inputs" placeholder="B" required>
+   <input type="number" name="avalue" id="cvalue" class="inputs" placeholder="C" required>
+  </div>
+  <button type="button" onclick="solve()" class="button">Solve</button>
+ </div>
+ <button type="button" onclick="show()" class="button">Console</button>
+ <marquee class="marquee">Welcome to quadratic solver</marquee>
+</body>
+<script>
+ 
+ const solve = () => {
+  const a = Number(document.querySelector("#avalue").value)
+  const b = Number(document.querySelector("#bvalue").value)
+  const c = Number(document.querySelector("#cvalue").value)
+  
+if (a!==0) {
+  const discriminant = (b**2)-(4*a*c)
+  if (discriminant < 0) {
+   alert("roots are in imaginary");
+   return;
+  } else if (discriminant === 0) {
+   const D = (Math.sqrt(discriminant))/(2*a)
+   const Z = (-b)/(2*a)
+   const x1 = Z+D
+   alert(`x is ${x1}`)
+   return;
+  } else {
+  const D = (Math.sqrt(discriminant))/(2*a)
+  const Z = (-b)/(2*a)
+  const x1 = Z+D
+  const x2 = Z-D
+  alert(`x is ${x1} or ${x2}`)
+  }
+} else {
+    alert(" enter a valid value")
+   return;
+  }
+  
+  
+ }
+ 
+ const show = (e)=>{
+  console.log(e)
+ }
+</script>
+</html>
